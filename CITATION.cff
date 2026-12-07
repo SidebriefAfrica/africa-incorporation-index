@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite this dataset or benchmark in research, journalism, or software, please cite it as below."
+type: dataset
+title: "Africa Company Incorporation & Compliance Index (57 Jurisdictions)"
+abstract: "Open CC BY 4.0 dataset of fixed USD company incorporation costs (standard tax ID included), turnaround timelines, local resident director mandates, 100% foreign ownership rules, OHADA membership, corporate income tax & VAT rates, and official registries across all 54 African countries plus Delaware (US), the United Kingdom, and Canada."
+authors:
+  - name: "Sidebrief"
+    website: "https://sidebrief.com"
+    email: "support@sidebrief.com"
+repository-code: "https://github.com/SidebriefAfrica/africa-incorporation-index"
+url: "https://sidebrief.com/reports/state-of-africa-incorporation-2026"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-07"
+keywords:
+  - africa
+  - company-registration
+  - incorporation
+  - compliance
+  - ohada
+  - tax-rates
+  - open-data
+  - openapi

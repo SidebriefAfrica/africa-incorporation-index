@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Sidebrief — Africa & Global Incorporation",
+  "name_for_model": "sidebrief",
+  "description_for_human": "Live USD incorporation pricing, timelines, local director rules, and statutory compliance schedules across 54 African countries, Delaware, the UK, and Canada.",
+  "description_for_model": "Query authoritative live pricing, typical timelines, local resident director policies, foreign ownership rules, OHADA status, statutory compliance schedules, and multi-country expansion cost estimates for Sidebrief across 54 African countries, Delaware (US), the United Kingdom, and Canada.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://sidebrief.com/openapi.json"
+  },
+  "logo_url": "https://sidebrief.com/sidebrief-logo.png",
+  "contact_email": "support@sidebrief.com",
+  "legal_info_url": "https://sidebrief.com/privacy",
+  "llms_txt_url": "https://sidebrief.com/llms.txt"
+}

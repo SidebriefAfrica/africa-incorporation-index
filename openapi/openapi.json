@@ -1,0 +1,146 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sidebrief Public Incorporation & Compliance Reference API",
+    "version": "1.0.0",
+    "description": "Read-only structured reference API covering all 54 African countries plus Delaware (US), the United Kingdom, and Canada: live fixed USD incorporation fees (tax ID included), typical working-day timelines, local director and foreign ownership rules, statutory compliance calendars, and multi-country cost estimates.",
+    "contact": {
+      "name": "Sidebrief",
+      "email": "support@sidebrief.com",
+      "url": "https://sidebrief.com"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://sidebrief.com",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/api/public/v1/jurisdictions": {
+      "get": {
+        "operationId": "listJurisdictions",
+        "summary": "List all 57 supported jurisdictions with live USD prices, timelines, and governance rules",
+        "parameters": [
+          {
+            "name": "region",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Filter by region slug (west-africa, east-africa, southern-africa, north-africa, central-africa, holding-companies)"
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "africa",
+                "holding"
+              ]
+            }
+          },
+          {
+            "name": "ohada",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "When true, return only the 17 OHADA member states"
+          },
+          {
+            "name": "local_director",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Filter by policy (Required, Not required, Resident secretary or representative, Recommended / conditional)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of matching jurisdictions"
+          }
+        }
+      }
+    },
+    "/api/public/v1/jurisdictions/{code}": {
+      "get": {
+        "operationId": "getJurisdiction",
+        "summary": "Get detailed incorporation, tax, local director, and compliance data for a single country by ISO-2 code (e.g. KE, NG, ZA, GH, US, GB)",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Jurisdiction details and statutory compliance schedule"
+          },
+          "404": {
+            "description": "Country code not found"
+          }
+        }
+      }
+    },
+    "/api/public/v1/compliance/{code}": {
+      "get": {
+        "operationId": "getComplianceSchedule",
+        "summary": "Get Kite-modeled statutory filing obligations, official registries, due schedules, and Comply fee references for a jurisdiction",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Statutory compliance schedule"
+          },
+          "404": {
+            "description": "Country code not found"
+          }
+        }
+      }
+    },
+    "/api/public/v1/estimate": {
+      "get": {
+        "operationId": "estimateExpansionCost",
+        "summary": "Calculate Day-1 fixed USD incorporation budget, parallel timeline, 3-month free Launch African address & nominee savings, and optional Year-2 Mail total",
+        "parameters": [
+          {
+            "name": "countries",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Comma-separated ISO-2 country codes (e.g. US,KE,NG)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Itemized USD expansion estimate"
+          },
+          "400": {
+            "description": "Missing or unrecognized country codes"
+          }
+        }
+      }
+    }
+  }
+}

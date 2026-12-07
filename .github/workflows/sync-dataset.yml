@@ -1,0 +1,27 @@
+name: Sync Live Dataset from sidebrief.com
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest datasets and OpenAPI spec
+        run: |
+          curl -fsSL https://sidebrief.com/datasets/africa-incorporation-index.json -o data/africa-incorporation-index.json
+          curl -fsSL https://sidebrief.com/datasets/africa-incorporation-index.csv -o data/africa-incorporation-index.csv
+          curl -fsSL https://sidebrief.com/openapi.json -o openapi/openapi.json
+          curl -fsSL https://sidebrief.com/.well-known/ai-plugin.json -o openapi/ai-plugin.json
+      - name: Commit updates if changed
+        run: |
+          git config user.name "sidebrief-bot"
+          git config user.email "support@sidebrief.com"
+          git add data/ openapi/
+          git diff --cached --quiet || (git commit -m "chore(data): sync latest 57-jurisdiction dataset & OpenAPI spec" && git push)
