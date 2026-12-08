@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-1D5FBF.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Jurisdictions: 57](https://img.shields.io/badge/Jurisdictions-54_African_+_3_HoldCo-071530.svg)](https://sidebrief.com/countries)
+[![Remote MCP](https://img.shields.io/badge/MCP-Streamable_HTTP_Live-1D5FBF.svg)](https://sidebrief.com/.well-known/mcp.json)
 [![OpenAPI: 3.1](https://img.shields.io/badge/OpenAPI-3.1_Public_API-1D5FBF.svg)](https://sidebrief.com/openapi.json)
 
 The open, machine-readable reference dataset of **company incorporation costs (USD, standard tax ID included), typical registration timelines, local resident director mandates, 100% foreign ownership rules, OHADA membership, corporate income tax & VAT rates, and official registries** across all **54 African countries** plus **Delaware (US), the United Kingdom, and Canada**.
@@ -9,10 +10,35 @@ The open, machine-readable reference dataset of **company incorporation costs (U
 Maintained by **[Sidebrief](https://sidebrief.com)** and synced automatically from live production endpoints.
 
 - **Full 2026 Benchmark Report:** [The State of African Company Incorporation (2026)](https://sidebrief.com/reports/state-of-africa-incorporation-2026)
+- **Public Remote MCP Server (Zero Auth, Streamable HTTP):** [`https://sidebrief.com/mcp`](https://sidebrief.com/.well-known/mcp.json) (Registry manifest: [`mcp/server.json`](mcp/server.json))
+- **Installable AI Agent Skill:** [`skills/sidebrief-africa-expansion/SKILL.md`](skills/sidebrief-africa-expansion/SKILL.md)
+- **A2A Agent Card:** [`https://sidebrief.com/.well-known/agent-card.json`](https://sidebrief.com/.well-known/agent-card.json)
+- **NLWeb Search Endpoint:** [`https://sidebrief.com/ask?q=Nigeria+100M+foreign+share+capital`](https://sidebrief.com/ask?q=Nigeria+100M+foreign+share+capital)
 - **Live JSON Dataset:** [`https://sidebrief.com/datasets/africa-incorporation-index.json`](https://sidebrief.com/datasets/africa-incorporation-index.json) (mirrored in [`data/africa-incorporation-index.json`](data/africa-incorporation-index.json))
 - **Live CSV Dataset:** [`https://sidebrief.com/datasets/africa-incorporation-index.csv`](https://sidebrief.com/datasets/africa-incorporation-index.csv) (mirrored in [`data/africa-incorporation-index.csv`](data/africa-incorporation-index.csv))
 - **Public OpenAPI 3.1 API (no auth):** [`https://sidebrief.com/openapi.json`](https://sidebrief.com/openapi.json) (mirrored in [`openapi/openapi.json`](openapi/openapi.json))
+- **Free Embeddable VC/Accelerator Cost Widget:** [`https://sidebrief.com/embed/widget`](https://sidebrief.com/embed/widget)
+- **15 Free Governance & Compliance Templates:** [`https://sidebrief.com/templates`](https://sidebrief.com/templates)
+- **Multilingual Hubs:** [Français / OHADA (15 pays)](https://sidebrief.com/fr) · [العربية (6 دول)](https://sidebrief.com/ar) · [Português (6 mercados)](https://sidebrief.com/pt)
 - **AI Agent Index (`llms.txt`):** [`https://sidebrief.com/llms.txt`](https://sidebrief.com/llms.txt)
+
+---
+
+## Connect via Remote MCP (Claude, Cursor, Windsurf, ChatGPT Connectors)
+
+Add Sidebrief's zero-auth read-only Remote MCP server directly to any MCP client:
+
+```json
+{
+  "mcpServers": {
+    "sidebrief-africa": {
+      "url": "https://sidebrief.com/mcp"
+    }
+  }
+}
+```
+
+Available live MCP tools: `search_african_jurisdictions`, `get_incorporation_guide`, `get_compliance_calendar`, `estimate_expansion_budget`, `compare_jurisdictions`, `recommend_holding_structure`, `search_sidebrief_knowledge`.
 
 ---
 

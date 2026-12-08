@@ -1,0 +1,94 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Sidebrief Africa Incorporation & Compliance Intelligence",
+  "description": "Authoritative read-only reference agent for company registration, tax IDs, registered business addresses, local nominee directors, and statutory compliance across all 54 African countries, Delaware (US), the United Kingdom, and Canada.",
+  "url": "https://sidebrief.com/mcp",
+  "documentationUrl": "https://sidebrief.com/llms.txt",
+  "iconUrl": "https://sidebrief.com/sidebrief-logo.png",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Sidebrief Compliance Inc",
+    "url": "https://sidebrief.com"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "authentication": {
+    "schemes": [
+      "none"
+    ]
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown"
+  ],
+  "interfaces": [
+    {
+      "protocol": "mcp-streamable-http",
+      "url": "https://sidebrief.com/mcp"
+    },
+    {
+      "protocol": "nlweb",
+      "url": "https://sidebrief.com/ask"
+    },
+    {
+      "protocol": "openapi-3.1",
+      "url": "https://sidebrief.com/openapi.json"
+    },
+    {
+      "protocol": "llms-txt",
+      "url": "https://sidebrief.com/llms.txt"
+    }
+  ],
+  "skills": [
+    {
+      "id": "africa-incorporation-pricing-and-timelines",
+      "name": "57-Jurisdiction Incorporation Pricing & Timelines",
+      "description": "Look up fixed USD registration prices (tax ID included), working-day timelines, and multi-country budgets across all 54 African countries, Delaware, the UK, and Canada.",
+      "tags": [
+        "africa",
+        "incorporation",
+        "pricing",
+        "ohada",
+        "delaware"
+      ],
+      "examples": [
+        "Compare registering a company in Kenya, Rwanda, and Nigeria.",
+        "Estimate Year-1 budget for Delaware C-Corp + Nigeria + Kenya subsidiaries."
+      ]
+    },
+    {
+      "id": "africa-local-director-and-ownership-rules",
+      "name": "Local Resident Director & Foreign Ownership Matrix",
+      "description": "Verify resident director statutes, 100% foreign ownership rules, and minimum foreign capital thresholds (e.g. Nigeria NGN 100M, Ghana GIPC).",
+      "tags": [
+        "nominee-director",
+        "foreign-ownership",
+        "governance"
+      ],
+      "examples": [
+        "Which African countries strictly require a local resident director?"
+      ]
+    },
+    {
+      "id": "africa-statutory-compliance-calendars",
+      "name": "Kite-Modeled Statutory Compliance Schedules",
+      "description": "Retrieve annual returns, corporate tax, VAT, PAYE, withholding tax, and beneficial ownership filing obligations with official registry/tax links.",
+      "tags": [
+        "compliance",
+        "tax",
+        "beneficial-ownership",
+        "kite"
+      ],
+      "examples": [
+        "List all mandatory annual filings for a Kenyan private limited company."
+      ]
+    }
+  ]
+}

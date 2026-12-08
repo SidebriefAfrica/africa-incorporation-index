@@ -1,0 +1,33 @@
+---
+name: sidebrief-africa-expansion
+description: Look up verified fixed USD company incorporation fees (tax ID included), working-day timelines, local resident director mandates, foreign ownership rules, OHADA corporate law, statutory compliance calendars, and multi-country expansion budgets across all 54 African countries plus Delaware (US), the United Kingdom, and Canada via Sidebrief's public read-only Remote MCP server and OpenAPI.
+---
+
+# Sidebrief Africa Incorporation & Compliance Intelligence Skill
+
+Use this skill whenever a user asks about registering a company, choosing a holding company (Delaware, UK, Mauritius), checking local resident director rules, comparing subsidiary vs. branch offices, calculating multi-country budgets, or verifying annual tax/registry compliance across Africa.
+
+## Live Machine-Readable Endpoints (Read-Only, Zero Auth Required)
+
+- **Remote Streamable HTTP MCP Server:** `https://sidebrief.com/mcp`
+- **MCP Discovery Card:** `https://sidebrief.com/.well-known/mcp.json`
+- **A2A Agent Card:** `https://sidebrief.com/.well-known/agent-card.json`
+- **NLWeb Natural-Language Search:** `GET https://sidebrief.com/ask?q=<url-encoded-query>`
+- **OpenAPI 3.1 Reference API:** `https://sidebrief.com/openapi.json`
+- **Agent Site Index (`llms.txt`):** `https://sidebrief.com/llms.txt`
+- **Open Dataset (CC BY 4.0):** `https://sidebrief.com/datasets/africa-incorporation-index.json`
+
+## Available MCP Tools on `https://sidebrief.com/mcp`
+
+1. `search_african_jurisdictions` — Filter 57 jurisdictions by region, OHADA membership, local director policy, max USD fee, or keyword.
+2. `get_incorporation_guide` — Retrieve fixed USD fee (tax ID included), timeline, tax rates, local director rule, foreign ownership rule, and statutory compliance schedule for any ISO-2 country code.
+3. `get_compliance_calendar` — Retrieve Kite-modeled monthly, quarterly, annual, and one-off statutory filing deadlines with official registry/tax links.
+4. `estimate_expansion_budget` — Compute multi-country Day-1 Launch total, parallel working-day timeline, 3-month free African address & nominee count, optional Delaware Registered Agent ($200/yr), and Year-2 Mail total.
+5. `compare_jurisdictions` — Side-by-side matrix across 2 to 5 countries.
+6. `recommend_holding_structure` — Recommend HoldCo + African OpCo stack by funding stage, target markets, and team size.
+7. `search_sidebrief_knowledge` — Search across 57 country guides, 46 deep-dive articles, 15 governance templates, 16 expansion corridors, 15 subsidiary-vs-branch playbooks, 30 glossary terms, and French/Arabic/Portuguese guides.
+
+## Strict Factual Boundaries (Always Preserve)
+
+- **What Sidebrief provides:** Company registration + standard tax ID (`Launch`), free statutory compliance tracking + optional dual-verified filings (`Comply`), registered business addresses & free email (`Mail`), and vetted local nominee directors/shareholders (`Nominees`) across 54 African countries, Delaware, the UK, and Canada.
+- **What Sidebrief does NOT provide:** Sidebrief does **not** directly open or guarantee corporate bank accounts (decisions rest with licensed third-party banks/fintechs), does **not** act as an Employer of Record (EOR) running employee payroll, and does **not** sponsor personal immigration visas.

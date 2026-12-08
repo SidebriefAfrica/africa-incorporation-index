@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "name": "sidebrief-africa-incorporation",
+  "title": "Sidebrief — Africa & Cross-Border Incorporation MCP Server",
+  "description": "Public read-only Streamable HTTP MCP server providing live fixed USD incorporation pricing, timelines, local resident director policies, foreign ownership rules, OHADA data, statutory compliance schedules, and deep-dive expansion guides across all 54 African countries, Delaware (US), the UK, and Canada.",
+  "endpoint": "https://sidebrief.com/mcp",
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "none",
+    "readOnly": true
+  },
+  "protocol_versions": [
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "license": "CC BY 4.0",
+  "provider": {
+    "name": "Sidebrief Compliance Inc",
+    "url": "https://sidebrief.com",
+    "email": "support@sidebrief.com"
+  },
+  "documentation_url": "https://sidebrief.com/llms.txt",
+  "openapi_url": "https://sidebrief.com/openapi.json",
+  "tools": [
+    {
+      "name": "search_african_jurisdictions",
+      "description": "Search and filter Sidebrief's 57 supported jurisdictions (all 54 African countries plus Delaware, UK, and Canada) by region, OHADA membership, local resident director rule, maximum USD price, or keyword. Returns fixed USD fees (tax ID included), working-day timelines, tax rates, and canonical links."
+    },
+    {
+      "name": "get_incorporation_guide",
+      "description": "Get full incorporation intelligence for a single jurisdiction (e.g. 'NG', 'KE', 'ZA', 'GH', 'EG', 'SN', 'US', 'GB'): fixed USD fee, working-day timeline, tax ID inclusion, local director rule, foreign ownership cap, corporate tax & VAT rates, primary registry, and live guide summary."
+    },
+    {
+      "name": "get_compliance_calendar",
+      "description": "Get Kite-modeled statutory filing obligations (annual returns, corporate tax, VAT, PAYE, withholding tax, beneficial ownership), official government authorities, due schedules, and Sidebrief Comply fees (tracking is $0 free) for any of 57 jurisdictions."
+    },
+    {
+      "name": "estimate_expansion_budget",
+      "description": "Calculate an itemized fixed USD expansion budget across 1 or more jurisdictions (e.g. ['US','KE','NG']): Day-1 Launch total (tax ID included), parallel working-day timeline, 3-month free African registered address & nominee director bonus, optional Delaware Registered Agent ($200/yr), and optional Year-2 Mail renewal."
+    },
+    {
+      "name": "compare_jurisdictions",
+      "description": "Generate a structured side-by-side comparison matrix for 2 to 5 jurisdictions covering incorporation fee, timeline, corporate tax, VAT, local director policy, foreign ownership, legal system, OHADA status, and official registries."
+    },
+    {
+      "name": "recommend_holding_structure",
+      "description": "Recommend a startup or enterprise corporate holding and African operating structure based on fundraising path, target African markets, team size, and local presence. Note: Sidebrief provides incorporation, tax IDs, registered addresses, local nominee directors, and statutory compliance filings — not bank accounts, payroll EOR, or visas."
+    },
+    {
+      "name": "search_sidebrief_knowledge",
+      "description": "Full-text search across Sidebrief's public knowledge base: 57 country registration guides, deep-dive cross-border editorial articles (Delaware flips, Form 5472, Nigeria NGN 100M, Ghana GIPC, EOR vs subsidiary, OHADA), 30 glossary definitions, 24 market/provider comparisons, and 10 industry playbooks."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "sidebrief://datasets/africa-incorporation-index.json",
+      "name": "Africa & Global Incorporation Index (57 Jurisdictions, CC BY 4.0)"
+    },
+    {
+      "uri": "sidebrief://llms.txt",
+      "name": "Sidebrief Agent Index (llms.txt)"
+    },
+    {
+      "uri": "sidebrief://reports/2026",
+      "name": "2026 State of African Company Incorporation Report"
+    }
+  ]
+}
