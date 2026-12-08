@@ -17,9 +17,10 @@ Maintained by **[Sidebrief](https://sidebrief.com)** and synced automatically fr
 - **Live JSON Dataset:** [`https://sidebrief.com/datasets/africa-incorporation-index.json`](https://sidebrief.com/datasets/africa-incorporation-index.json) (mirrored in [`data/africa-incorporation-index.json`](data/africa-incorporation-index.json))
 - **Live CSV Dataset:** [`https://sidebrief.com/datasets/africa-incorporation-index.csv`](https://sidebrief.com/datasets/africa-incorporation-index.csv) (mirrored in [`data/africa-incorporation-index.csv`](data/africa-incorporation-index.csv))
 - **Public OpenAPI 3.1 API (no auth):** [`https://sidebrief.com/openapi.json`](https://sidebrief.com/openapi.json) (mirrored in [`openapi/openapi.json`](openapi/openapi.json))
+- **Free Founder & Expansion Tools (8 tools):** [AI Credits & Grants Finder](https://sidebrief.com/tools/credits-and-grants-finder) · [EOR vs. Subsidiary Calculator](https://sidebrief.com/tools/eor-vs-subsidiary-calculator) · [Delaware Franchise Tax & Form 5472 Calculator](https://sidebrief.com/tools/delaware-franchise-tax-calculator) · [57-Country Name & Entity Checker](https://sidebrief.com/tools/company-name-and-entity-checker) · [All 8 Tools](https://sidebrief.com/tools)
 - **Free Embeddable VC/Accelerator Cost Widget:** [`https://sidebrief.com/embed/widget`](https://sidebrief.com/embed/widget)
 - **15 Free Governance & Compliance Templates:** [`https://sidebrief.com/templates`](https://sidebrief.com/templates)
-- **Multilingual Hubs:** [Français / OHADA (15 pays)](https://sidebrief.com/fr) · [العربية (6 دول)](https://sidebrief.com/ar) · [Português (6 mercados)](https://sidebrief.com/pt)
+- **Multilingual Hubs (27 Country Guides + 18 Growth Articles):** [Français / OHADA](https://sidebrief.com/fr) · [العربية (RTL)](https://sidebrief.com/ar) · [Português](https://sidebrief.com/pt)
 - **AI Agent Index (`llms.txt`):** [`https://sidebrief.com/llms.txt`](https://sidebrief.com/llms.txt)
 
 ---
@@ -38,7 +39,7 @@ Add Sidebrief's zero-auth read-only Remote MCP server directly to any MCP client
 }
 ```
 
-Available live MCP tools: `search_african_jurisdictions`, `get_incorporation_guide`, `get_compliance_calendar`, `estimate_expansion_budget`, `compare_jurisdictions`, `recommend_holding_structure`, `search_sidebrief_knowledge`.
+Available live MCP tools (9): `search_african_jurisdictions`, `get_incorporation_guide`, `get_compliance_calendar`, `estimate_expansion_budget`, `compare_jurisdictions`, `recommend_holding_structure`, `search_sidebrief_knowledge`, `find_startup_credits_and_grants`, `calculate_eor_vs_subsidiary`.
 
 ---
 

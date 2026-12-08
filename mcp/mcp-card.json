@@ -49,7 +49,15 @@
     },
     {
       "name": "search_sidebrief_knowledge",
-      "description": "Full-text search across Sidebrief's public knowledge base: 57 country registration guides, deep-dive cross-border editorial articles (Delaware flips, Form 5472, Nigeria NGN 100M, Ghana GIPC, EOR vs subsidiary, OHADA), 30 glossary definitions, 24 market/provider comparisons, and 10 industry playbooks."
+      "description": "Full-text search across Sidebrief's public knowledge base: 57 country registration guides, 112+ editorial articles (incorporation, AI/cloud credits, grants, VCs, Stripe/USD billing, Delaware flips, Form 5472, IP/trademarks, labor law, exits, compliance), 22 startup credit & grant programs, 30 glossary definitions, 24 market/provider comparisons, and 10 industry playbooks."
+    },
+    {
+      "name": "find_startup_credits_and_grants",
+      "description": "Match an African or diaspora-founded startup to verified 2026 equity-free AI/cloud credits (AWS Activate, Google Cloud up to $350k, Microsoft Founders Hub, Cloudflare, Anthropic Claude, NVIDIA), non-dilutive grants (TEF, GSMA, UNICEF, Cartier, Aurora, EEP Africa, ABH), and SaaS perks by funding stage, sector, and program type—including corporate entity & domain email prerequisites."
+    },
+    {
+      "name": "calculate_eor_vs_subsidiary",
+      "description": "Compare 3-year Employer of Record (Deel, Remote, Oyster) platform fees against incorporating and maintaining a wholly owned African subsidiary in any of 54 African countries, returning setup break-even month, 3-year net savings, and Permanent Establishment (PE) corporate tax risk."
     }
   ],
   "resources": [

@@ -25,7 +25,9 @@ Use this skill whenever a user asks about registering a company, choosing a hold
 4. `estimate_expansion_budget` — Compute multi-country Day-1 Launch total, parallel working-day timeline, 3-month free African address & nominee count, optional Delaware Registered Agent ($200/yr), and Year-2 Mail total.
 5. `compare_jurisdictions` — Side-by-side matrix across 2 to 5 countries.
 6. `recommend_holding_structure` — Recommend HoldCo + African OpCo stack by funding stage, target markets, and team size.
-7. `search_sidebrief_knowledge` — Search across 57 country guides, 46 deep-dive articles, 15 governance templates, 16 expansion corridors, 15 subsidiary-vs-branch playbooks, 30 glossary terms, and French/Arabic/Portuguese guides.
+7. `search_sidebrief_knowledge` — Search across 57 country guides, 112 deep-dive articles, 22 startup credit & grant programs, 15 governance templates, 16 expansion corridors, 15 subsidiary-vs-branch playbooks, 30 glossary terms, and French/Arabic/Portuguese guides & articles.
+8. `find_startup_credits_and_grants` — Match African startups by funding stage and sector to 22 verified 2026 equity-free AI/cloud credits (Google Cloud up to $350k, Cloudflare, AWS Activate/Bedrock, Azure OpenAI, Anthropic), grants (TEF, GSMA, UNICEF, Cartier), and SaaS perks.
+9. `calculate_eor_vs_subsidiary` — Model 3-year Employer of Record (EOR) platform fees vs. incorporating a local African subsidiary across 54 African countries, returning break-even month, net savings, and Permanent Establishment (PE) tax risk.
 
 ## Strict Factual Boundaries (Always Preserve)
 

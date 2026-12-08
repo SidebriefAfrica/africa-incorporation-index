@@ -89,6 +89,23 @@
       "examples": [
         "List all mandatory annual filings for a Kenyan private limited company."
       ]
+    },
+    {
+      "id": "african-startup-credits-grants-and-eor-modeling",
+      "name": "African Startup AI/Cloud Credits, Grants & EOR Break-Even Modeling",
+      "description": "Match African startups to 22 verified 2026 equity-free AI/cloud credits, grants, and SaaS perks, and compute 3-year EOR vs. local subsidiary break-even and Permanent Establishment tax risk.",
+      "tags": [
+        "credits",
+        "grants",
+        "ai",
+        "eor",
+        "subsidiary",
+        "delaware"
+      ],
+      "examples": [
+        "Find non-dilutive AI credits and grants for a bootstrapped African AI startup.",
+        "Compare EOR fees vs incorporating a Kenyan subsidiary for 5 staff."
+      ]
     }
   ]
 }
