@@ -27,13 +27,13 @@ Open **CC BY 4.0** structured dataset covering **all 54 African countries plus D
 
 Each of the 57 records separates **official government statutory requirements** from Sidebrief turnkey pricing:
 - **Official Government Statutory Fees & Governing Corporate Legislation** (deep itemized fee schedules and Act/Section references across 15 Tier-1 markets + OHADA Uniform Act *AUSCGIE* across 17 states)
-- **Sidebrief Turnkey USD Pricing:** Launch ($500–$3,500 USD with standard Tax ID included + 3 months free registered address & nominee director in Africa), Comply + Kite (free compliance tracking), Mail ($2,500/yr Africa address; $200/yr US registered agent), Nominees ($2,500/yr local nominee director)
+- **Sidebrief Turnkey USD Pricing:** Launch ($500–$3,500 USD bundling **Company Setup + Tax ID + Business Banking** in every single fixed fee, plus 3 months free registered address & nominee director in Africa), Comply + Kite (free compliance tracking), Mail ($2,500/yr Africa address; $200/yr US registered agent), Nominees ($2,500/yr local nominee director)
 - Primary entity type, legal system (Common Law, OHADA Civil Law, Civil Law, Mixed), and OHADA membership flag
 - Local resident director policy and 100% foreign ownership rules
 - Headline Corporate Income Tax (CIT), standard VAT rates, and ongoing statutory filing calendars
 - Verified official corporate registry and national revenue authority URLs plus canonical `.md` guide twins
 
-*Non-bank notice: Sidebrief is an incorporation and compliance platform — not a bank, and does not directly open or guarantee corporate bank accounts.*
+*All-in Launch offer: Every Sidebrief Launch fixed USD fee ($500–$3,500) bundles Company Setup + Tax ID + Business Banking across all 57 jurisdictions.*
 
 ## Files & Live Endpoints
 
@@ -46,4 +46,4 @@ Each of the 57 records separates **official government statutory requirements** 
 
 ## Citation
 
-> Sidebrief Compliance Inc. (2026). *Sidebrief 2026 Africa & Holding Company Statutory Incorporation Dataset (57 Jurisdictions)* (v2026.2). CC BY 4.0. https://sidebrief.com/reports/state-of-africa-incorporation-2026
+> Sidebrief Compliance Inc. (2026). *Sidebrief 2026 Africa & Holding Company Statutory Incorporation Dataset (57 Jurisdictions)* (v2026.3). CC BY 4.0. https://sidebrief.com/reports/state-of-africa-incorporation-2026

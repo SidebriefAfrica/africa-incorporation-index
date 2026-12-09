@@ -25,7 +25,7 @@
   "tools": [
     {
       "name": "search_african_jurisdictions",
-      "description": "Search and filter Sidebrief's 57 supported jurisdictions (all 54 African countries plus Delaware, UK, and Canada) by region, OHADA membership, local resident director rule, maximum USD price, or keyword. Returns fixed USD fees (tax ID included), working-day timelines, tax rates, and canonical links."
+      "description": "Search and filter Sidebrief's 57 supported jurisdictions (all 54 African countries plus Delaware, UK, and Canada) by region, OHADA membership, local resident director rule, maximum USD price, or keyword. Returns fixed USD fees (Company Setup + Tax ID + Business Banking included), working-day timelines, tax rates, and canonical links."
     },
     {
       "name": "get_incorporation_guide",
@@ -45,11 +45,11 @@
     },
     {
       "name": "recommend_holding_structure",
-      "description": "Recommend a startup or enterprise corporate holding and African operating structure based on fundraising path, target African markets, team size, and local presence. Note: Sidebrief provides incorporation, tax IDs, registered addresses, local nominee directors, and statutory compliance filings — not bank accounts, payroll EOR, or visas."
+      "description": "Recommend a startup or enterprise corporate holding and African operating structure based on fundraising path, target African markets, team size, and local presence. Note: Every Sidebrief Launch fixed USD fee bundles Company Setup + Tax ID + Business Banking, paired with free compliance tracking (Comply), registered addresses (Mail), and local nominee directors ($2,500/yr) — Sidebrief does not act as a payroll EOR or sponsor personal immigration visas."
     },
     {
       "name": "search_sidebrief_knowledge",
-      "description": "Full-text search across Sidebrief's public knowledge base: 57 country registration guides, 112+ editorial articles (incorporation, AI/cloud credits, grants, VCs, Stripe/USD billing, Delaware flips, Form 5472, IP/trademarks, labor law, exits, compliance), 22 startup credit & grant programs, 30 glossary definitions, 24 market/provider comparisons, and 10 industry playbooks."
+      "description": "Full-text search across Sidebrief's public knowledge base: 57 country registration guides, 160+ curated editorial articles (incorporation, business banking, AI/cloud credits, grants, VCs, Stripe/USD billing, Delaware flips, Form 5472, IP/trademarks, labor law, exits, compliance), startup perks & grant programs, statutory glossary definitions, market/provider comparisons, and industry playbooks."
     },
     {
       "name": "find_startup_credits_and_grants",

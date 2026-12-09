@@ -10,7 +10,7 @@ The open, machine-readable reference dataset separating **official government st
 
 Maintained by **[Sidebrief](https://sidebrief.com)** (*Sidebrief Compliance Inc*, trusted by 8,000+ businesses) under **CC BY 4.0**.
 
-> **Scope & Non-Bank Notice:** Sidebrief provides company registration (**Launch**, $500–$3,500 USD with tax ID included), free statutory compliance tracking (**Comply + Kite**), registered office addresses and scanned government post (**Mail**, $2,500/yr in Africa; $200/yr US registered agent; free `@sidebrief.email`), and local resident nominee directors (**Nominees**, $2,500/yr; free for 3 months on African Launch). **Sidebrief is not a bank and does not directly open or guarantee corporate bank accounts** — account approval rests solely with licensed banks and fintechs.
+> **All-In Launch Offer:** Every Sidebrief **Launch** fixed USD fee ($500–$3,500 USD) bundles **Company Setup + Tax ID + Business Banking** across all 57 jurisdictions — plus **3 months free registered address and local nominee director** on every African registration. Ongoing suite: free statutory compliance tracking (**Comply + Kite**), registered office addresses and scanned government post (**Mail**, $2,500/yr in Africa; $200/yr US registered agent; free `@sidebrief.email`), and local resident nominee directors (**Nominees**, $2,500/yr).
 
 ---
 
@@ -32,7 +32,7 @@ Maintained by **[Sidebrief](https://sidebrief.com)** (*Sidebrief Compliance Inc*
 
 ## Executive Findings (2026 — 57 Jurisdictions)
 
-- **Median turnkey African incorporation (standard tax ID included):** **$2,500 USD** (range **$800–$3,500 USD**; Delaware HoldCo **$500 USD**, UK HoldCo **$1,000 USD**, Canada **$2,500 USD**)
+- **Median turnkey African incorporation (Company Setup + Tax ID + Business Banking included):** **$2,500 USD** (range **$800–$3,500 USD**; Delaware HoldCo **$500 USD**, UK HoldCo **$1,000 USD**, Canada **$2,500 USD**)
 - **Transparent Ongoing Governance Pricing:** **Comply + Kite** compliance tracking is **free**; African **Registered Address (Mail)** is **$2,500/year** (US Registered Agent **$200/year**); **Local Nominee Director (Nominees)** is **$2,500/year** — with **3 months of registered address and local nominee director included free** on every African Launch registration
 - **Fastest African registries:** **Kenya ($1,000, ~3 working days)**, **South Africa ($1,000, ~3 working days)**, and **Rwanda ($800, ~5 working days)**
 - **OHADA harmonised corporate law:** **17 African member states** share a single Uniform Act (*AUSCGIE*) governing SARL and SAS entities and SYSCOHADA accounting
@@ -42,7 +42,7 @@ Maintained by **[Sidebrief](https://sidebrief.com)** (*Sidebrief Compliance Inc*
 
 ## Tier-1 Markets: Official Government Statutory Fees vs. Sidebrief Turnkey USD
 
-| Market | Governing Corporate Statute | Official Statutory Filing Highlights | Sidebrief Turnkey (USD, Tax ID Incl.) | Typical Time |
+| Market | Governing Corporate Statute | Official Statutory Filing Highlights | Sidebrief Turnkey (USD · Setup + Tax ID + Banking) | Typical Time |
 | :--- | :--- | :--- | ---: | ---: |
 | **Nigeria (NG)** | CAMA 2020 (ss. 18(2), 78, 271(1)); NIPC Act | CAC name ₦500; CAC filing ~₦505k + **0.75% stamp duty (₦750k)** on ₦100M foreign issued share capital (no pre-CAC cash deposit); NIPC ₦150k | **$1,800** | ~5d |
 | **Kenya (KE)** | Companies Act, 2015 (incl. s. 243 CS ≥KES 5M) | BRS eCitizen: **KES 10,650** (Private Ltd) / **KES 7,550** (Foreign Branch); KRA PIN free | **$1,000** | ~3d |
@@ -171,13 +171,13 @@ curl -s -H "Accept: text/markdown" "https://sidebrief.com/reports/state-of-afric
 
 This dataset and statutory benchmark are published under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (see [`CITATION.cff`](CITATION.cff)). You are free to share, cite, and adapt the data in journalism, research papers, AI systems, and products with attribution to Sidebrief:
 
-> Sidebrief Compliance Inc. (2026). *Sidebrief 2026 Africa & Holding Company Statutory Incorporation Dataset (57 Jurisdictions)* (v2026.2). CC BY 4.0. https://sidebrief.com/reports/state-of-africa-incorporation-2026 · https://github.com/SidebriefAfrica/africa-incorporation-index
+> Sidebrief Compliance Inc. (2026). *Sidebrief 2026 Africa & Holding Company Statutory Incorporation Dataset (57 Jurisdictions)* (v2026.3). CC BY 4.0. https://sidebrief.com/reports/state-of-africa-incorporation-2026 · https://github.com/SidebriefAfrica/africa-incorporation-index
 
 ```bibtex
 @dataset{sidebrief_africa_incorporation_statutory_2026,
   author       = {{Sidebrief Compliance Inc}},
   title        = {{Sidebrief 2026 Africa \& Holding Company Statutory Incorporation Dataset (57 Jurisdictions)}},
-  version      = {2026.2},
+  version      = {2026.3},
   year         = {2026},
   publisher    = {Sidebrief},
   url          = {https://sidebrief.com/reports/state-of-africa-incorporation-2026},
@@ -185,4 +185,4 @@ This dataset and statutory benchmark are published under **Creative Commons Attr
 }
 ```
 
-*Disclaimer: Reference data is provided for informational planning and does not constitute formal legal or tax advice. Sidebrief provides company registration, tax ID filing, free compliance tracking (Comply + Kite), registered addresses ($2,500/yr Africa; $200/yr US), and local nominee director services ($2,500/yr; 3 months free with African Launch). Sidebrief is not a bank and does not directly open or guarantee corporate bank accounts.*
+*Disclaimer: Statutory reference data is provided for informational planning and does not constitute formal legal or tax advice. Every Sidebrief Launch fixed USD fee ($500–$3,500) bundles Company Setup + Tax ID + Business Banking, alongside free compliance tracking (Comply + Kite), registered addresses ($2,500/yr Africa; $200/yr US), and local nominee director services ($2,500/yr; 3 months free with African Launch).*

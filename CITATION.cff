@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you cite this dataset, statutory reference benchmark, or 2026 report in research, journalism, policy analysis, or software, please cite it using the metadata below."
 type: dataset
 title: "Sidebrief 2026 Africa & Holding Company Statutory Incorporation Dataset (57 Jurisdictions)"
-abstract: "Open CC BY 4.0 machine-readable dataset separating official government statutory incorporation fees, governing corporate statutes, primary registry URLs, turnaround timelines, local resident director mandates, 100% foreign ownership rules, OHADA membership, corporate income tax and VAT rates, and ongoing statutory compliance schedules from Sidebrief fixed USD turnkey pricing across all 54 African countries plus Delaware (US), the United Kingdom, and Canada."
+abstract: "Open CC BY 4.0 machine-readable dataset separating official government statutory incorporation fees, governing corporate statutes, primary registry URLs, turnaround timelines, local resident director mandates, 100% foreign ownership rules, OHADA membership, corporate income tax and VAT rates, and ongoing statutory compliance schedules from Sidebrief fixed USD turnkey pricing — where every Sidebrief Launch fee bundles Company Setup + Tax ID + Business Banking across all 54 African countries plus Delaware (US), the United Kingdom, and Canada."
 authors:
   - name: "Sidebrief"
     website: "https://sidebrief.com"
@@ -23,12 +23,13 @@ identifiers:
 repository-code: "https://github.com/SidebriefAfrica/africa-incorporation-index"
 url: "https://sidebrief.com/reports/state-of-africa-incorporation-2026"
 license: CC-BY-4.0
-version: "2026.2"
+version: "2026.3"
 date-released: "2026-12-09"
 keywords:
   - africa
   - company-registration
   - incorporation
+  - business-banking
   - corporate-law
   - statutory-compliance
   - ohada

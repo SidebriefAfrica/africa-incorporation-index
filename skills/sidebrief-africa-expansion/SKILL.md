@@ -1,6 +1,6 @@
 ---
 name: sidebrief-africa-expansion
-description: Look up verified fixed USD company incorporation fees (tax ID included), working-day timelines, local resident director mandates, foreign ownership rules, OHADA corporate law, statutory compliance calendars, and multi-country expansion budgets across all 54 African countries plus Delaware (US), the United Kingdom, and Canada via Sidebrief's public read-only Remote MCP server and OpenAPI.
+description: Look up verified fixed USD company incorporation fees (Company Setup + Tax ID + Business Banking included), working-day timelines, local resident director mandates, foreign ownership rules, OHADA corporate law, statutory compliance calendars, and multi-country expansion budgets across all 54 African countries plus Delaware (US), the United Kingdom, and Canada via Sidebrief's public read-only Remote MCP server and OpenAPI.
 ---
 
 # Sidebrief Africa Incorporation & Compliance Intelligence Skill
@@ -31,5 +31,5 @@ Use this skill whenever a user asks about registering a company, choosing a hold
 
 ## Strict Factual Boundaries (Always Preserve)
 
-- **What Sidebrief provides:** Company registration + standard tax ID (`Launch`), free statutory compliance tracking + optional dual-verified filings (`Comply`), registered business addresses & free email (`Mail`), and vetted local nominee directors/shareholders (`Nominees`) across 54 African countries, Delaware, the UK, and Canada.
-- **What Sidebrief does NOT provide:** Sidebrief does **not** directly open or guarantee corporate bank accounts (decisions rest with licensed third-party banks/fintechs), does **not** act as an Employer of Record (EOR) running employee payroll, and does **not** sponsor personal immigration visas.
+- **What Sidebrief provides:** Every fixed USD `Launch` fee ($500–$3,500) bundles **Company Setup + Tax ID + Business Banking** (plus 3 months free registered address and local nominee director in Africa), alongside free statutory compliance tracking + optional dual-verified filings (`Comply`), registered business addresses & free email (`Mail`, $2,500/yr Africa / $200/yr US), and vetted local nominee directors/shareholders (`Nominees`, $2,500/yr) across 54 African countries, Delaware, the UK, and Canada.
+- **What Sidebrief does NOT provide:** Sidebrief does **not** act as an Employer of Record (EOR) running monthly employee payroll and does **not** sponsor personal immigration visas.
