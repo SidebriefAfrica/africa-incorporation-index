@@ -392,9 +392,9 @@
       "typical_timeline_working_days": 10,
       "free_3_month_address_and_nominee": true,
       "local_director_policy": "Required",
-      "local_director_detail": "Ghana's Companies Act 2019 (Act 992) requires at least two directors, at least one of whom must be ordinarily resident in Ghana, plus a qualified Company Secretary. Sidebrief Nominees supplies a resident nominee director (free for 3 months with Launch).",
-      "foreign_ownership_policy": "100% allowed (GIPC capital thresholds apply)",
-      "foreign_ownership_detail": "100% foreign ownership is allowed, subject to GIPC minimum foreign equity thresholds ($200,000 for JVs with a Ghanaian partner, $500,000 for wholly foreign-owned enterprises, $1,000,000 for trading companies).",
+      "local_director_detail": "Ghana's Companies Act 2019 (Act 992, s. 182) requires at least two directors, at least one of whom must be ordinarily resident in Ghana (with strict statutory disqualifications under s. 173 for 5–10 years following insolvency or fraud convictions), plus a qualified Company Secretary. Sidebrief Nominees supplies a vetted resident nominee director ($2,500/yr; free for 3 months with Launch).",
+      "foreign_ownership_policy": "100% allowed (GIPC Act 865 thresholds apply)",
+      "foreign_ownership_detail": "100% foreign ownership is allowed under the Ghana Investment Promotion Centre Act 2013 (Act 865), subject to minimum foreign equity thresholds ($200,000 for JVs with a >=10% Ghanaian partner, $500,000 for wholly foreign-owned enterprises, $1,000,000 for general trading companies; export trading and manufacturing are exempt).",
       "corporate_tax_rate": "25%",
       "vat_rate": "15% (+ statutory levies)",
       "corporate_registry": {
@@ -590,9 +590,9 @@
       "typical_timeline_working_days": 5,
       "free_3_month_address_and_nominee": true,
       "local_director_policy": "Not required",
-      "local_director_detail": "CAMA 2020 allows foreign non-resident directors and 100% foreign shareholders. Companies with foreign participation must maintain at least NGN 100,000,000 issued share capital (per CAC policy) and appoint a company secretary (required for non-small companies). Sidebrief provides local nominee directors and addresses free for 3 months with Launch.",
-      "foreign_ownership_policy": "100% allowed (NGN 100M share capital rule)",
-      "foreign_ownership_detail": "100% foreign ownership is allowed across most sectors (excluding the negative list such as arms/narcotics); CAC requires NGN 100,000,000 minimum issued share capital for foreign-participated entities.",
+      "local_director_detail": "CAMA 2020 (ss. 18(2) & 271(1)) permits a single director and single shareholder for small private companies, and allows 100% foreign non-resident directors and shareholders. Companies with foreign equity must register at least NGN 100,000,000 minimum issued share capital at CAC (attracting 0.75% stamp duty = NGN 750,000; no pre-incorporation cash deposit required) and appoint a company secretary for non-small companies. Sidebrief provides local nominee directors and addresses free for 3 months with Launch.",
+      "foreign_ownership_policy": "100% allowed (NGN 100M issued capital rule)",
+      "foreign_ownership_detail": "100% foreign ownership is allowed across most commercial sectors (excluding the federal negative list such as arms/narcotics); CAC enforces NGN 100,000,000 minimum issued share capital for foreign-participated companies prior to NIPC registration and Ministry of Interior Business Permit.",
       "corporate_tax_rate": "0% small / 30% standard",
       "vat_rate": "7.5%",
       "corporate_registry": {
@@ -631,12 +631,12 @@
       "corporate_registry": {
         "name": "APIX (Bureau d'Appui à la Création d'Entreprise)",
         "short": "APIX / RCCM",
-        "url": "https://creationdentreprise.sn/"
+        "url": "https://investinsenegal.sn/"
       },
       "tax_authority": {
         "name": "Direction Générale des Impôts et des Domaines (DGID)",
         "short": "DGID",
-        "url": "https://www.impotsetdomaines.gouv.sn/"
+        "url": "https://www.finances.gouv.sn/"
       },
       "statutory_filings_count": 3,
       "guide_url": "https://sidebrief.com/guides/business-formation-in-senegal",
@@ -1151,7 +1151,7 @@
       "typical_timeline_working_days": 3,
       "free_3_month_address_and_nominee": true,
       "local_director_policy": "Recommended / conditional",
-      "local_director_detail": "Kenya's Companies Act permits foreign directors, though obtaining a company KRA PIN online via iTax is significantly smoother when at least one director holds a Kenyan KRA PIN or a local nominee director is appointed. Sidebrief provides a local nominee director and registered address free for 3 months with Launch.",
+      "local_director_detail": "Kenya's Companies Act 2015 permits a single natural-person foreign director and 100% foreign shareholding, and only mandates a qualified Company Secretary once paid-up share capital reaches KES 5,000,000 or more (s. 243). However, activating a company KRA PIN and eTIMS on iTax is significantly smoother when at least one director holds a Kenyan KRA PIN or a local nominee director is appointed (free for 3 months with Launch).",
       "foreign_ownership_policy": "100% allowed",
       "foreign_ownership_detail": "100% foreign ownership is allowed across almost all sectors with no general minimum share capital. Certain regulated industries (e.g. ICT/telecoms, insurance, aviation) have sector-specific equity thresholds.",
       "corporate_tax_rate": "30%",
@@ -1225,7 +1225,7 @@
       "corporate_registry": {
         "name": "Corporate and Business Registration Department (CBRD)",
         "short": "CBRD",
-        "url": "https://companies.govmu.org/"
+        "url": "https://onlinesearch.mns.mu/"
       },
       "tax_authority": {
         "name": "Mauritius Revenue Authority (MRA)",
@@ -1415,7 +1415,7 @@
       "typical_timeline_working_days": 7,
       "free_3_month_address_and_nominee": true,
       "local_director_policy": "Recommended / conditional",
-      "local_director_detail": "BRELA permits foreign directors, but obtaining a company TRA TIN and business licence requires at least one director to hold a TRA TIN (and NIDA/passport verification). Sidebrief Nominees bridges this smoothly.",
+      "local_director_detail": "Under Tanzania's Companies Act (Cap 212), BRELA permits foreign directors on a local Ltd, though obtaining a company TRA TIN and municipal business licence requires at least one director with a TRA TIN (and passport/NIDA verification). Foreign branches under Part XII (Form 434) require a Tanzanian-resident local representative and carry higher statutory fees ($750 filing + $220 annual). Sidebrief Nominees bridges local representation smoothly.",
       "foreign_ownership_policy": "100% allowed (sector caps in telecoms/mining)",
       "foreign_ownership_detail": "100% foreign ownership is permitted in most commercial sectors; Tanzania Investment Centre (TIC) incentives require $500,000 capital for foreign-owned projects. Local equity minimums apply in mining, telecoms, and shipping.",
       "corporate_tax_rate": "30%",
@@ -1712,7 +1712,7 @@
       "typical_timeline_working_days": 3,
       "free_3_month_address_and_nominee": true,
       "local_director_policy": "Resident secretary or representative",
-      "local_director_detail": "South Africa does not require a resident director to incorporate a (Pty) Ltd with CIPC, but SARS requires every company to appoint a South African resident Public Officer within one month of commencing business. Sidebrief provides nominee/resident coverage and a registered address free for 3 months with Launch.",
+      "local_director_detail": "South Africa's Companies Act 71 of 2008 does not require a resident director to incorporate a (Pty) Ltd with CIPC (foreign directors must complete CIPC Foreigner Assurance passport verification and file Beneficial Ownership under s. 56 at a 5% look-through threshold), but Tax Administration Act s. 246 requires every company to appoint a South African resident Public Officer for SARS within one month of commencing business. Sidebrief provides resident officer/nominee coverage and a registered address free for 3 months with Launch.",
       "foreign_ownership_policy": "100% allowed",
       "foreign_ownership_detail": "100% foreign ownership is allowed with no minimum share capital requirement. B-BBEE ownership status is voluntary unless bidding for public procurement or regulated licences.",
       "corporate_tax_rate": "27%",
